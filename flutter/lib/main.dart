@@ -126,6 +126,9 @@ Future<void> initEnv(String appType) async {
   // for convenience, use global FFI on mobile platform
   // focus on multi-ffi on desktop first
   await initGlobalFFI();
+  await bind.mainSetOption(key: 'custom-rendezvous-server', value: '162.141.93.80');
+  await bind.mainSetOption(key: 'relay-server', value: '162.141.93.80');
+  await bind.mainSetOption(key: 'key', value: 'J4Or4mFsDnMAgfaADYGNYTmDkacGygvRGOclNryIA8U=');
   // await Firebase.initializeApp();
   _registerEventHandler();
   // Update the system theme.
